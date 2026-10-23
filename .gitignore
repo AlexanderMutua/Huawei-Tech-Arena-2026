@@ -1,0 +1,32 @@
+
+# Competition datasets
+*.csv
+*.parquet
+
+# Huawei caches
+huawei_cache_*/
+cache/
+data/
+submissions/
+
+# Model checkpoints and numerical arrays
+*.npy
+*.npz
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.ckpt
+
+# Python generated files
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local secrets
+.env
+.env.*
