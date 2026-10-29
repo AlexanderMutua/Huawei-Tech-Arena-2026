@@ -1,0 +1,67 @@
+{
+  "chosen": {
+    "auc": 0.8359855859566322,
+    "rounds": {
+      "base": 473,
+      "shallow": 1318,
+      "extra": 782
+    },
+    "name": "u6",
+    "n_features": 189
+  },
+  "baseline_auc": null,
+  "min_gain": 0.0003,
+  "signature": {
+    "data": {
+      "train": [
+        "C:\\Users\\Administrator\\OneDrive - Technological University Dublin\\Documents\\GitHub\\Huawei-Tech-Arena-2026\\train.csv",
+        7261257246,
+        1792576103496527700
+      ],
+      "evaluation": [
+        "C:\\Users\\Administrator\\OneDrive - Technological University Dublin\\Documents\\GitHub\\Huawei-Tech-Arena-2026\\evaluation.csv",
+        458854688,
+        1792576133340908300
+      ]
+    },
+    "als": [
+      [
+        9,
+        1000.0,
+        300.0,
+        10.0
+      ],
+      [
+        9,
+        1000.0,
+        300.0,
+        10.0
+      ],
+      [
+        9,
+        1000.0,
+        300.0,
+        10.0
+      ],
+      [
+        10,
+        1000.0,
+        300.0,
+        10.0
+      ]
+    ],
+    "als_iters": 12,
+    "ext": 256,
+    "prev_events": 64,
+    "blocks": 3,
+    "taste_dim": 8,
+    "expo_dim": 9,
+    "svd_dim": 12,
+    "cap_info": 1,
+    "table_mode": "causal",
+    "neg_frac": 1.0,
+    "user_weight": 0.0,
+    "val_days": 1,
+    "update6": 1
+  }
+}
