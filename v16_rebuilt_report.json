@@ -1,0 +1,21 @@
+{
+  "winner": "lgb_deep",
+  "weights": [
+    [
+      "lgb_deep",
+      1.0
+    ]
+  ],
+  "blend_mode": "prob",
+  "first_event_selection_auc": {
+    "lgb_shallow": 0.829121949822763,
+    "lgb_deep": 0.8291465845813819,
+    "catboost": 0.8288573909104731
+  },
+  "first_event_confirmation_auc": {
+    "lgb_shallow": 0.8135300682023205,
+    "lgb_deep": 0.8133845636147591,
+    "catboost": 0.8134166019204196
+  },
+  "note": "Models trained on v10 downsampled fit and earlier day; no full-data refit. Compare leaderboard cautiously."
+}
