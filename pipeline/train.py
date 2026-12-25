@@ -2,7 +2,7 @@
 """Huawei TechArena 2026 - Phase 1 click prediction.   V11 Update 7
 
     pip install numpy pandas scipy scikit-learn lightgbm
-    python huawei_v11_update7.py --train train.csv --evaluation evaluation.csv --out submission_v11u7.csv   (pip install torch for the NN head)
+    python pipeline/train.py --train train.csv --evaluation evaluation.csv --out submission_v11u7.csv   (pip install torch for the NN head)
     --mode validate | submit | both (default)        peak memory ~3 GB
 
 NEW IN UPDATE 7 (all measured on the same first-event hold-out; Update 6 ensemble = 0.83602)

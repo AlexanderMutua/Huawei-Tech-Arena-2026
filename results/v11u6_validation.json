@@ -14,12 +14,12 @@
   "signature": {
     "data": {
       "train": [
-        "C:\\Users\\Administrator\\OneDrive - Technological University Dublin\\Documents\\GitHub\\Huawei-Tech-Arena-2026\\train.csv",
+        "train.csv",
         7261257246,
         1792576103496527700
       ],
       "evaluation": [
-        "C:\\Users\\Administrator\\OneDrive - Technological University Dublin\\Documents\\GitHub\\Huawei-Tech-Arena-2026\\evaluation.csv",
+        "evaluation.csv",
         458854688,
         1792576133340908300
       ]
